@@ -1,0 +1,12 @@
+Connecting to 127.0.0.1:55893
+Connected.
+INFO Lab3 messenger: REGISTER first
+OK Registered; joined lobby
+OK Joined study
+[study] bob: Hello from bob 한글
+Preparing file sample.bin (SHA-256 59f410ae5e17962412e2aed4f815918f634932f2abf084f00bb638c4db017850)
+[study] alice: Hello from alice 한글
+Sending to 1 receiver(s)
+File queued: sample.bin; waiting for receiver verification.
+Receiver bob verified SHA-256: Saved; SHA-256 verified
+Transfer complete: all receivers saved and verified SHA-256.

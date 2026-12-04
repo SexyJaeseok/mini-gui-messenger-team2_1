@@ -1,0 +1,206 @@
+Lab3 chat listening on 127.0.0.1:57875 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+REGISTER dave
+JOIN alice study
+JOIN bob study
+JOIN carol other
+JOIN dave study
+Lab3 chat listening on 127.0.0.1:46147 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+REGISTER dave
+JOIN alice study
+JOIN bob study
+JOIN carol other
+JOIN dave study
+Lab3 chat listening on 127.0.0.1:51159 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+REGISTER dave
+JOIN alice study
+JOIN bob study
+JOIN carol other
+JOIN dave study
+Lab3 chat listening on 127.0.0.1:35441 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+REGISTER dave
+JOIN alice study
+JOIN bob study
+JOIN carol other
+JOIN dave study
+Lab3 chat listening on 127.0.0.1:32905 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+REGISTER dave
+JOIN dave study
+Lab3 chat listening on 127.0.0.1:52649 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:40681 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:59745 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:58255 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:51463 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:41997 (select, 32 clients)
+REGISTER alice
+REGISTER carol
+JOIN alice study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:48483 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:56421 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:33945 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:35841 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:55529 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:33429 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:37315 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:37751 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:47961 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:48901 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:37983 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER dave
+JOIN alice study
+JOIN bob study
+JOIN dave study
+Lab3 chat listening on 127.0.0.1:37987 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:51725 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+Lab3 chat listening on 127.0.0.1:45423 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER dave
+JOIN alice study
+JOIN bob study
+JOIN dave study
+Lab3 chat listening on 127.0.0.1:39279 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+JOIN alice elsewhere
+Lab3 chat listening on 127.0.0.1:50923 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other
+JOIN bob elsewhere
+Lab3 chat listening on 127.0.0.1:56721 (select, 32 clients)
+REGISTER alice
+REGISTER bob
+REGISTER carol
+JOIN alice study
+JOIN bob study
+JOIN carol other

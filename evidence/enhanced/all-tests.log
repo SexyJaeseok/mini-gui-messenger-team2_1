@@ -1,0 +1,184 @@
+python3 tests/integration.py
+PASS pthread workers joined, total=14
+PASS buffer 2 producers/2 consumers/10 items exactly once
+PASS buffer 2/2 occupancy within 0..5
+PASS buffer 4 producers/3 consumers/50 items exactly once
+PASS buffer 4/3 occupancy within 0..5
+PASS buffer 1 producers/4 consumers/5 items exactly once
+PASS buffer 1/4 occupancy within 0..5
+PASS buffer 4 producers/1 consumers/5 items exactly once
+PASS buffer 4/1 occupancy within 0..5
+PASS alternate exits normally
+PASS binary flag alternates parent/child
+PASS messages spaced one second apart
+PASS users scoped to room
+PASS multiple rooms listed
+PASS fragmented TCP record and UTF-8 chat
+PASS room isolation
+PASS file transfer 0 bytes
+PASS file transfer 13 bytes
+PASS file transfer 262144 bytes
+PASS coalesced TCP records
+PASS malformed base64 refused
+PASS duplicate user refused
+PASS server survives a peer disconnect
+PASS HTTP GET static HTML
+PASS HTTP POST body
+PASS CGI GET QUERY_STRING
+PASS CGI POST stdin
+PASS HTTP missing file 404
+PASS HTTP unsupported method 405
+PASS HTTP invalid URL 400
+PASS HTTP traversal blocked
+PASS HTTP oversized POST refused
+PASS duplicate Content-Length refused
+PASS fragmented POST body reassembled
+ALL 34 CHECKS PASSED
+bin/transfer_test
+PASS create fixture
+PASS write fixture
+PASS encode frame interface
+PASS binary UTF-8 filename roundtrip
+PASS duplicate names preserve previous file
+PASS path traversal name refused
+PASS invalid base64 refused
+PASS empty file accepted
+PASS missing source refused
+PASS create size boundary
+PASS oversized source refused
+TRANSFER ALL CHECKS PASSED
+bin/stream_transfer_test
+PASS temporary test directory
+PASS begin size boundary
+PASS incoming total recorded
+PASS received progress reaches exact size
+PASS SHA-256 checked binary file committed
+PASS completed transfer removed
+PASS begin size boundary
+PASS incoming total recorded
+PASS sequential chunk accepted
+PASS received progress reaches exact size
+PASS SHA-256 checked binary file committed
+PASS completed transfer removed
+PASS begin size boundary
+PASS incoming total recorded
+PASS sequential chunk accepted
+PASS sequential chunk accepted
+PASS sequential chunk accepted
+PASS sequential chunk accepted
+PASS sequential chunk accepted
+PASS sequential chunk accepted
+PASS sequential chunk accepted
+PASS sequential chunk accepted
+PASS received progress reaches exact size
+PASS SHA-256 checked binary file committed
+PASS completed transfer removed
+PASS same original filename preserves all three completed files
+PASS begin mismatched hash fixture
+PASS receive mismatched hash fixture
+PASS checksum mismatch refused
+PASS checksum mismatch leaves no received or temporary file
+PASS begin incomplete fixture
+PASS premature finish refused
+PASS premature finish cleans temporary file
+PASS begin out-of-order fixture
+PASS out-of-order chunk refused
+PASS invalid chunk clears active state
+PASS out-of-order failure cleans temporary file
+PASS begin invalid encoding fixture
+PASS corrupt base64 refused
+PASS invalid encoding cleans temporary file
+PASS begin cancellation fixture
+PASS receive partial data before cancel
+PASS cancel removes partial file and state
+PASS begin duplicate id fixture
+PASS duplicate active transfer id refused
+PASS duplicate begin does not destroy original transfer
+PASS original duplicate-id transfer completes
+PASS path traversal filename refused
+PASS backslash filename refused
+PASS NUL filename refused
+PASS invalid transfer id refused
+PASS oversized metadata refused
+PASS malformed SHA-256 refused
+PASS concurrent transfer slot accepted
+PASS concurrent transfer slot accepted
+PASS concurrent transfer slot accepted
+PASS concurrent transfer slot accepted
+PASS concurrent transfer slot accepted
+PASS concurrent transfer slot accepted
+PASS concurrent transfer slot accepted
+PASS concurrent transfer slot accepted
+PASS ninth simultaneous transfer refused
+PASS sender cancellation preserves other sender state
+PASS clear removes all uncommitted files
+PASS receive directory can change for future transfer
+PASS new transfer uses chosen receive directory
+PASS create inspect fixture
+PASS inspect calculates real byte count and SHA-256
+PASS directory source refused
+PASS missing source refused
+PASS create oversized inspect fixture
+PASS oversized source refused before hashing
+STREAM TRANSFER ALL 72 CHECKS PASSED
+python3 tests/stream_protocol.py
+PASS chunk payload exactly relayed: bytes_0 to bob
+PASS chunk payload exactly relayed: bytes_0 to dave
+PASS other room receives no file frames: bytes_0
+PASS no FDONE before all recipients acknowledge: bytes_0
+PASS FDONE follows receiver receipts: bytes_0
+PASS other room receives no receipt: bytes_0
+PASS chunk payload exactly relayed: bytes_13 to bob
+PASS chunk payload exactly relayed: bytes_13 to dave
+PASS other room receives no file frames: bytes_13
+PASS no FDONE before all recipients acknowledge: bytes_13
+PASS FDONE follows receiver receipts: bytes_13
+PASS other room receives no receipt: bytes_13
+PASS chunk payload exactly relayed: bytes_100003 to bob
+PASS chunk payload exactly relayed: bytes_100003 to dave
+PASS other room receives no file frames: bytes_100003
+PASS no FDONE before all recipients acknowledge: bytes_100003
+PASS FDONE follows receiver receipts: bytes_100003
+PASS other room receives no receipt: bytes_100003
+PASS chunk payload exactly relayed: bytes_262144 to bob
+PASS chunk payload exactly relayed: bytes_262144 to dave
+PASS other room receives no file frames: bytes_262144
+PASS no FDONE before all recipients acknowledge: bytes_262144
+PASS FDONE follows receiver receipts: bytes_262144
+PASS other room receives no receipt: bytes_262144
+PASS chunk payload exactly relayed: snapshot to bob
+PASS joining after FBEGIN receives no partial transfer
+PASS FDONE follows receiver receipts: snapshot
+PASS invalid metadata rejected: oversize
+PASS invalid metadata rejected: negative
+PASS invalid metadata rejected: bad_hash
+PASS invalid metadata rejected: bad/name
+PASS invalid metadata rejected: bad_name64
+PASS empty recipient set rejected
+PASS invalid stream aborts both ends: wrong_sequence
+PASS invalid stream aborts both ends: over_declared
+PASS invalid stream aborts both ends: chunk_oversize
+PASS invalid stream aborts both ends: corrupt_base64
+PASS invalid stream aborts both ends: premature_end
+PASS malformed active-transfer frame cleans receiver state
+PASS data after FEND rejected
+PASS duplicate transfer ID aborts existing reception
+PASS per-sender concurrent transfer limit enforced
+PASS cancel releases transfer capacity
+PASS nonrecipient cannot send a receipt
+PASS success receipt before FEND refused
+PASS chunk payload exactly relayed: receipt to bob
+PASS FDONE follows receiver receipts: receipt
+PASS receiver save failure reaches sender and aborts transfer
+PASS midstream user cancellation reaches receiver
+PASS sender disconnect cancels partial reception
+PASS recipient disconnect aborts remaining transfer
+PASS room change aborts transfer: alice
+PASS room change aborts transfer: bob
+PASS 30-second inactivity timeout cancels receiver and releases ID
+STREAM PROTOCOL ALL 54 CHECKS PASSED
+QT_QPA_PLATFORM=offscreen bin/editor --self-test
+This plugin does not support propagateSizeHints()
+EDITOR PASS: UTF-8 save/open/undo verified
+QT_QPA_PLATFORM=offscreen python3 tests/gui_smoke.py
+GUI PASS: two clients, UTF-8 chat, 128KiB bytes, SHA-256 receipt and FDONE

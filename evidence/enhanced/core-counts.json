@@ -1,0 +1,52 @@
+{
+  "criterion": "Only server/GUI messenger C/C++ source and headers. Physical lines include blanks/comments but no fictitious empty line after final newline. Secondary metric removes // and /* */ comments while respecting quoted strings/chars, then counts nonblank physical lines including braces and preprocessor lines. All tests/ files, CLI and standalone personal exercises excluded. GUI embedded --self-test helpers remain within messenger.cpp whole-file count.",
+  "files": [
+    {
+      "file": "src/chat_server.c",
+      "physical_lines": 493,
+      "blank_lines": 27,
+      "comment_only_lines": 4,
+      "nonblank_noncomment_lines": 462,
+      "sha256": "4d72a6f8ce5abc6b1c64cb1140a5588f72904dc86653be002cd1125f5973b418"
+    },
+    {
+      "file": "src/net.h",
+      "physical_lines": 51,
+      "blank_lines": 3,
+      "comment_only_lines": 0,
+      "nonblank_noncomment_lines": 48,
+      "sha256": "7135bab698b7d9ec13a571eab8cbdab5548eb673fcb7b47fbec206daa9c77db2"
+    },
+    {
+      "file": "src/messenger.cpp",
+      "physical_lines": 448,
+      "blank_lines": 24,
+      "comment_only_lines": 0,
+      "nonblank_noncomment_lines": 424,
+      "sha256": "ed180de659e6710a2b3aac7bf8aa99bd2147bcf78f1ed6ba7ca809689b18e4da"
+    },
+    {
+      "file": "src/file_transfer.cpp",
+      "physical_lines": 319,
+      "blank_lines": 23,
+      "comment_only_lines": 2,
+      "nonblank_noncomment_lines": 294,
+      "sha256": "62586c9eecc5582105e229fcdd27b6344c088504eacc946b62352ad1a8805cae"
+    },
+    {
+      "file": "src/file_transfer.h",
+      "physical_lines": 56,
+      "blank_lines": 8,
+      "comment_only_lines": 4,
+      "nonblank_noncomment_lines": 44,
+      "sha256": "66bb86c47e3a1c604de5bf104d630ed9a2a3603dbef9b23c0f426eb727f81cd2"
+    }
+  ],
+  "totals": {
+    "physical_lines": 1367,
+    "blank_lines": 85,
+    "comment_only_lines": 10,
+    "nonblank_noncomment_lines": 1272
+  },
+  "minimum_physical_lines": 1001
+}

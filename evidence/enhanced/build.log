@@ -1,0 +1,3 @@
+g++ -std=c++17 -Wall -Wextra -Wpedantic -O2 -g -fPIC src/messenger.cpp src/file_transfer.cpp -o bin/messenger $(pkg-config --cflags --libs Qt5Widgets Qt5Network)
+g++ -std=c++17 -Wall -Wextra -Wpedantic -O2 -g -fPIC -Isrc tests/transfer_test.cpp src/file_transfer.cpp -o bin/transfer_test $(pkg-config --cflags --libs Qt5Core)
+make: 'bin/stream_transfer_test' is up to date.

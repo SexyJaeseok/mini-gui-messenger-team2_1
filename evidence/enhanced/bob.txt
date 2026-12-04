@@ -1,0 +1,8 @@
+Connecting to 127.0.0.1:55893
+Connected.
+INFO Lab3 messenger: REGISTER first
+OK Registered; joined lobby
+OK Joined study
+[study] bob: Hello from bob 한글
+[study] alice: Hello from alice 한글
+Received file from alice -> /tmp/lab3-gui-w5jdhsg_/bob-received/7895d33a-2a4d-4dd3-8ee6-449ddf62cd55_sample.bin (SHA-256 verified)

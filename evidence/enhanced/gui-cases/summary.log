@@ -1,0 +1,3 @@
+PASS SHA-256 mismatch rejected with ERROR receipt and no saved file
+PASS blocked receive folder reports ERROR without replacing existing file
+PASS sender cancellation discards partial file and GUI does not report save success

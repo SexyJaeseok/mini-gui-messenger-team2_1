@@ -1,0 +1,8 @@
+Connecting to 127.0.0.1:48355
+Connected.
+INFO Controlled GUI error-path test
+OK Registered; joined lobby
+OK Joined study
+[study] alice: Hello from alice 한글
+[study] bob: Hello from bob 한글
+Incoming file rejected: Cannot create receive directory.

@@ -1,0 +1,4 @@
+PASS two Qt clients and UTF-8 chat
+PASS 128KiB chunked binary bytes match
+PASS receiver SHA-256 and atomic save
+PASS sender receives verified receipt and FDONE

@@ -1,0 +1,54 @@
+PASS chunk payload exactly relayed: bytes_0 to bob
+PASS chunk payload exactly relayed: bytes_0 to dave
+PASS other room receives no file frames: bytes_0
+PASS no FDONE before all recipients acknowledge: bytes_0
+PASS FDONE follows receiver receipts: bytes_0
+PASS other room receives no receipt: bytes_0
+PASS chunk payload exactly relayed: bytes_13 to bob
+PASS chunk payload exactly relayed: bytes_13 to dave
+PASS other room receives no file frames: bytes_13
+PASS no FDONE before all recipients acknowledge: bytes_13
+PASS FDONE follows receiver receipts: bytes_13
+PASS other room receives no receipt: bytes_13
+PASS chunk payload exactly relayed: bytes_100003 to bob
+PASS chunk payload exactly relayed: bytes_100003 to dave
+PASS other room receives no file frames: bytes_100003
+PASS no FDONE before all recipients acknowledge: bytes_100003
+PASS FDONE follows receiver receipts: bytes_100003
+PASS other room receives no receipt: bytes_100003
+PASS chunk payload exactly relayed: bytes_262144 to bob
+PASS chunk payload exactly relayed: bytes_262144 to dave
+PASS other room receives no file frames: bytes_262144
+PASS no FDONE before all recipients acknowledge: bytes_262144
+PASS FDONE follows receiver receipts: bytes_262144
+PASS other room receives no receipt: bytes_262144
+PASS chunk payload exactly relayed: snapshot to bob
+PASS joining after FBEGIN receives no partial transfer
+PASS FDONE follows receiver receipts: snapshot
+PASS invalid metadata rejected: oversize
+PASS invalid metadata rejected: negative
+PASS invalid metadata rejected: bad_hash
+PASS invalid metadata rejected: bad/name
+PASS invalid metadata rejected: bad_name64
+PASS empty recipient set rejected
+PASS invalid stream aborts both ends: wrong_sequence
+PASS invalid stream aborts both ends: over_declared
+PASS invalid stream aborts both ends: chunk_oversize
+PASS invalid stream aborts both ends: corrupt_base64
+PASS invalid stream aborts both ends: premature_end
+PASS malformed active-transfer frame cleans receiver state
+PASS data after FEND rejected
+PASS duplicate transfer ID aborts existing reception
+PASS per-sender concurrent transfer limit enforced
+PASS cancel releases transfer capacity
+PASS nonrecipient cannot send a receipt
+PASS success receipt before FEND refused
+PASS chunk payload exactly relayed: receipt to bob
+PASS FDONE follows receiver receipts: receipt
+PASS receiver save failure reaches sender and aborts transfer
+PASS midstream user cancellation reaches receiver
+PASS sender disconnect cancels partial reception
+PASS recipient disconnect aborts remaining transfer
+PASS room change aborts transfer: alice
+PASS room change aborts transfer: bob
+PASS 30-second inactivity timeout cancels receiver and releases ID

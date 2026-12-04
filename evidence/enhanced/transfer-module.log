@@ -1,0 +1,73 @@
+PASS temporary test directory
+PASS begin size boundary
+PASS incoming total recorded
+PASS received progress reaches exact size
+PASS SHA-256 checked binary file committed
+PASS completed transfer removed
+PASS begin size boundary
+PASS incoming total recorded
+PASS sequential chunk accepted
+PASS received progress reaches exact size
+PASS SHA-256 checked binary file committed
+PASS completed transfer removed
+PASS begin size boundary
+PASS incoming total recorded
+PASS sequential chunk accepted
+PASS sequential chunk accepted
+PASS sequential chunk accepted
+PASS sequential chunk accepted
+PASS sequential chunk accepted
+PASS sequential chunk accepted
+PASS sequential chunk accepted
+PASS sequential chunk accepted
+PASS received progress reaches exact size
+PASS SHA-256 checked binary file committed
+PASS completed transfer removed
+PASS same original filename preserves all three completed files
+PASS begin mismatched hash fixture
+PASS receive mismatched hash fixture
+PASS checksum mismatch refused
+PASS checksum mismatch leaves no received or temporary file
+PASS begin incomplete fixture
+PASS premature finish refused
+PASS premature finish cleans temporary file
+PASS begin out-of-order fixture
+PASS out-of-order chunk refused
+PASS invalid chunk clears active state
+PASS out-of-order failure cleans temporary file
+PASS begin invalid encoding fixture
+PASS corrupt base64 refused
+PASS invalid encoding cleans temporary file
+PASS begin cancellation fixture
+PASS receive partial data before cancel
+PASS cancel removes partial file and state
+PASS begin duplicate id fixture
+PASS duplicate active transfer id refused
+PASS duplicate begin does not destroy original transfer
+PASS original duplicate-id transfer completes
+PASS path traversal filename refused
+PASS backslash filename refused
+PASS NUL filename refused
+PASS invalid transfer id refused
+PASS oversized metadata refused
+PASS malformed SHA-256 refused
+PASS concurrent transfer slot accepted
+PASS concurrent transfer slot accepted
+PASS concurrent transfer slot accepted
+PASS concurrent transfer slot accepted
+PASS concurrent transfer slot accepted
+PASS concurrent transfer slot accepted
+PASS concurrent transfer slot accepted
+PASS concurrent transfer slot accepted
+PASS ninth simultaneous transfer refused
+PASS sender cancellation preserves other sender state
+PASS clear removes all uncommitted files
+PASS receive directory can change for future transfer
+PASS new transfer uses chosen receive directory
+PASS create inspect fixture
+PASS inspect calculates real byte count and SHA-256
+PASS directory source refused
+PASS missing source refused
+PASS create oversized inspect fixture
+PASS oversized source refused before hashing
+STREAM TRANSFER ALL 72 CHECKS PASSED
